@@ -93,7 +93,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="py-24 bg-background relative">
-      <div className="container px-6">
+      <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-4 text-white">
             <span className="text-primary">// </span> CONTACT US

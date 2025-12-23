@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 export function About() {
   return (
     <section id="about" className="py-24 bg-secondary/30 relative">
-      <div className="container px-6">
+      <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -24,7 +24,7 @@ export function About() {
             <p className="text-gray-400 font-exo leading-relaxed">
               Founded on the principles of innovation and precision, we specialize in bridging the gap between complex emerging technologies and practical business applications. Whether it's integrating generative AI or building robust blockchain infrastructures, we deliver excellence.
             </p>
-            
+
             <div className="grid grid-cols-2 gap-8 pt-4">
               <div>
                 <h4 className="text-4xl font-orbitron font-bold text-primary mb-2">50+</h4>
@@ -47,11 +47,11 @@ export function About() {
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent z-10"></div>
               {/* Abstract decorative graphic */}
               <div className="absolute inset-0 flex items-center justify-center">
-                 <div className="w-32 h-32 border-4 border-primary rounded-full animate-pulse opacity-50"></div>
-                 <div className="absolute w-48 h-48 border border-white/20 rounded-full animate-spin-slow"></div>
+                <div className="w-32 h-32 border-4 border-primary rounded-full animate-pulse opacity-50"></div>
+                <div className="absolute w-48 h-48 border border-white/20 rounded-full animate-spin-slow"></div>
               </div>
               <div className="absolute bottom-0 left-0 right-0 p-8 z-20 bg-gradient-to-t from-black to-transparent">
-                 <p className="text-white font-rajdhani font-bold text-lg">"We build what others only imagine."</p>
+                <p className="text-white font-rajdhani font-bold text-lg">"We build what others only imagine."</p>
               </div>
             </div>
           </motion.div>
