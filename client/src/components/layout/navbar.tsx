@@ -3,7 +3,6 @@ import { Link } from "wouter";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import logo from "@assets/logo_wolvex_1766485286507.png";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -27,14 +26,14 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass py-2" : "bg-transparent py-6"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "glass py-2" : "bg-transparent py-6"
+        }`}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <div className="flex items-center gap-2 cursor-pointer" onClick={() => scrollToSection("hero")}>
-           <img src={logo} alt="Wolvex Logo" className="h-10 w-auto" style={{ mixBlendMode: 'lighten' }} />
-           <span className="text-xl font-bold font-orbitron tracking-wider text-white">WOLVEX</span>
+          <span className="text-2xl font-bold font-orbitron tracking-wider">
+            <span className="text-white">Wolvex</span> <span className="text-primary">Services</span>
+          </span>
         </div>
 
         {/* Desktop Nav */}
@@ -48,7 +47,7 @@ export function Navbar() {
               {item}
             </button>
           ))}
-          <Button 
+          <Button
             className="bg-primary hover:bg-primary/80 text-white rounded-none px-6 font-orbitron text-xs tracking-widest clip-path-slant"
             onClick={() => scrollToSection("contact")}
           >
@@ -84,7 +83,7 @@ export function Navbar() {
                   {item}
                 </button>
               ))}
-              <Button 
+              <Button
                 className="bg-primary hover:bg-primary/80 text-white w-full rounded-none font-orbitron text-xs tracking-widest mt-4"
                 onClick={() => scrollToSection("contact")}
               >
