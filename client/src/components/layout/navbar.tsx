@@ -33,7 +33,7 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <div className="flex items-center gap-2 cursor-pointer" onClick={() => scrollToSection("hero")}>
-           <img src={logo} alt="Wolvex Logo" className="h-10 w-auto" />
+           <img src={logo} alt="Wolvex Logo" className="h-10 w-auto" style={{ mixBlendMode: 'lighten' }} />
            <span className="text-xl font-bold font-orbitron tracking-wider text-white">WOLVEX</span>
         </div>
 
